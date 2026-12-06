@@ -1,0 +1,636 @@
+{
+ "banana__bract_mosaic_virus": {
+  "type": "virus",
+  "name_en": "Banana bract mosaic virus",
+  "name_ta": "வாழை பிராக்ட் மொசைக் வைரஸ் நோய்",
+  "care_en": [
+   "Virus diseases cannot be cured; remove and destroy infected plants early.",
+   "Plant virus-free tissue-culture plants or healthy suckers.",
+   "Control aphids, which spread the virus, and remove weeds."
+  ],
+  "care_ta": [
+   "வைரஸ் நோய்களுக்கு மருந்து இல்லை; பாதிக்கப்பட்ட செடிகளை உடனே அகற்றி அழிக்கவும்.",
+   "நோயற்ற திசு வளர்ப்பு கன்றுகள் அல்லது ஆரோக்கியமான கன்றுகளை நடவும்.",
+   "வைரஸைப் பரப்பும் அசுவினிப் பூச்சிகளைக் கட்டுப்படுத்தவும்; களைகளை அகற்றவும்."
+  ],
+  "chem_en": "Aphid control may be advised by your agriculture officer; there is no chemical cure for the virus.",
+  "chem_ta": "அசுவினிக் கட்டுப்பாட்டை வேளாண் அலுவலர் பரிந்துரைக்கலாம்; வைரஸுக்கு இரசாயன மருந்து இல்லை."
+ },
+ "banana__cordana": {
+  "type": "disease",
+  "name_en": "Cordana leaf spot",
+  "name_ta": "கார்டானா இலைப்புள்ளி நோய்",
+  "care_en": [
+   "Remove and destroy badly infected leaves; do not leave them in the field.",
+   "Improve drainage and plant spacing; remove weeds.",
+   "Avoid too much nitrogen fertiliser; use balanced fertiliser."
+  ],
+  "care_ta": [
+   "கடுமையாகப் பாதிக்கப்பட்ட இலைகளை அகற்றி அழிக்கவும்; வயலில் விட்டுவிடாதீர்கள்.",
+   "வடிகாலையும் செடி இடைவெளியையும் மேம்படுத்தவும்; களைகளை அகற்றவும்.",
+   "அதிக தழைச்சத்து (நைட்ரஜன்) உரத்தைத் தவிர்த்து, சமச்சீர் உரமிடவும்."
+  ],
+  "chem_en": "Commonly advised: mancozeb or copper oxychloride. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: மான்கோசெப் அல்லது காப்பர் ஆக்ஸிகுளோரைடு. வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "banana__healthy": {
+  "type": "healthy",
+  "name_en": "Healthy leaf",
+  "name_ta": "ஆரோக்கியமான இலை",
+  "care_en": [
+   "No disease seen. Keep up regular care: balanced fertiliser, good drainage and weeding.",
+   "Check your leaves regularly so problems are caught early."
+  ],
+  "care_ta": [
+   "நோய் எதுவும் தெரியவில்லை. சமச்சீர் உரம், நல்ல வடிகால், களை எடுத்தல் போன்ற வழக்கமான பராமரிப்பைத் தொடரவும்.",
+   "பிரச்சனைகளை ஆரம்பத்திலேயே கண்டறிய இலைகளை அடிக்கடி பரிசோதிக்கவும்."
+  ],
+  "chem_en": "",
+  "chem_ta": ""
+ },
+ "banana__insectpest": {
+  "type": "pest",
+  "name_en": "Insect pest damage",
+  "name_ta": "பூச்சித் தாக்குதல்",
+  "care_en": [
+   "Look closely to identify the pest (on the leaf, stem or fruit).",
+   "Remove heavily damaged leaves and keep the field free of weeds and debris.",
+   "Neem-based sprays can help reduce pests."
+  ],
+  "care_ta": [
+   "இலை, தண்டு அல்லது காயில் எந்தப் பூச்சி என்பதை நெருக்கமாகப் பார்த்து அடையாளம் காணவும்.",
+   "கடுமையாக சேதமடைந்த இலைகளை அகற்றி, வயலில் களை மற்றும் குப்பைகள் இல்லாமல் வைக்கவும்.",
+   "வேம்பு சார்ந்த தெளிப்புகள் பூச்சிகளைக் குறைக்க உதவும்."
+  ],
+  "chem_en": "If damage is heavy, ask your agriculture officer which insecticide to use and how much.",
+  "chem_ta": "பாதிப்பு அதிகமாக இருந்தால், எந்த பூச்சிக்கொல்லியை எவ்வளவு பயன்படுத்துவது என வேளாண் அலுவலரிடம் கேட்கவும்."
+ },
+ "banana__moko": {
+  "type": "disease",
+  "name_en": "Moko disease (bacterial wilt)",
+  "name_ta": "மோகோ நோய் (பாக்டீரியா வாடல்)",
+  "care_en": [
+   "A serious disease with no cure. Remove and destroy infected plants along with their roots.",
+   "Disinfect knives and tools between plants. Do not move soil or suckers out of the affected area.",
+   "Report it quickly to your agriculture or horticulture officer."
+  ],
+  "care_ta": [
+   "இது தீவிரமான நோய்; மருந்து இல்லை. பாதிக்கப்பட்ட செடிகளை வேருடன் அகற்றி அழிக்கவும்.",
+   "ஒவ்வொரு செடிக்கும் இடையே கத்தி, கருவிகளைக் கிருமிநீக்கம் செய்யவும். பாதிக்கப்பட்ட பகுதியிலிருந்து மண் அல்லது கன்றுகளை எடுத்துச் செல்லாதீர்கள்.",
+   "உடனே உங்கள் வேளாண்மை அல்லது தோட்டக்கலை அலுவலரிடம் தெரிவிக்கவும்."
+  ],
+  "chem_en": "",
+  "chem_ta": ""
+ },
+ "banana__panama": {
+  "type": "disease",
+  "name_en": "Panama wilt",
+  "name_ta": "பனாமா வாடல் நோய்",
+  "care_en": [
+   "No cure once a plant is infected; remove and destroy infected plants.",
+   "Use disease-free tissue-culture plants and avoid replanting banana in infected soil.",
+   "Improve drainage. Bio-agents such as Trichoderma or Pseudomonas may be advised to protect healthy plants."
+  ],
+  "care_ta": [
+   "நோய் தாக்கிய செடியைக் குணப்படுத்த முடியாது; அதை அகற்றி அழிக்கவும்.",
+   "நோயற்ற திசு வளர்ப்பு கன்றுகளைப் பயன்படுத்தவும்; பாதிக்கப்பட்ட மண்ணில் மீண்டும் வாழை நடுவதைத் தவிர்க்கவும்.",
+   "வடிகாலை மேம்படுத்தவும். ஆரோக்கியமான செடிகளைப் பாதுகாக்க டிரைக்கோடெர்மா அல்லது சூடோமோனாஸ் போன்ற உயிரி காரணிகள் பரிந்துரைக்கப்படலாம்."
+  ],
+  "chem_en": "",
+  "chem_ta": ""
+ },
+ "banana__pestalotiopsis": {
+  "type": "disease",
+  "name_en": "Pestalotiopsis leaf spot",
+  "name_ta": "பெஸ்டலோடியாப்சிஸ் இலைப்புள்ளி நோய்",
+  "care_en": [
+   "Remove and destroy badly infected leaves; do not leave them in the field.",
+   "Avoid injuring leaves and keep the plants well fed.",
+   "Avoid overhead irrigation and water-logging."
+  ],
+  "care_ta": [
+   "கடுமையாகப் பாதிக்கப்பட்ட இலைகளை அகற்றி அழிக்கவும்; வயலில் விட்டுவிடாதீர்கள்.",
+   "இலைகளில் காயம் ஏற்படுவதைத் தவிர்த்து, செடிகளுக்குத் தேவையான உரமிடவும்.",
+   "மேலிருந்து நீர் பாய்ச்சுவதையும் நீர் தேங்குவதையும் தவிர்க்கவும்."
+  ],
+  "chem_en": "Commonly advised: mancozeb or copper oxychloride. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: மான்கோசெப் அல்லது காப்பர் ஆக்ஸிகுளோரைடு. வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "banana__sigatoka": {
+  "type": "disease",
+  "name_en": "Sigatoka leaf spot",
+  "name_ta": "சிகடோகா இலைப்புள்ளி நோய்",
+  "care_en": [
+   "Remove and destroy badly infected leaves; do not leave them in the field.",
+   "Improve drainage and plant spacing; control weeds.",
+   "Do not leave cut leaves lying in the field."
+  ],
+  "care_ta": [
+   "கடுமையாகப் பாதிக்கப்பட்ட இலைகளை அகற்றி அழிக்கவும்; வயலில் விட்டுவிடாதீர்கள்.",
+   "வடிகாலையும் செடி இடைவெளியையும் மேம்படுத்தவும்; களைகளைக் கட்டுப்படுத்தவும்.",
+   "வெட்டிய இலைகளை வயலில் போட்டு வைக்காதீர்கள்."
+  ],
+  "chem_en": "Commonly advised: propiconazole or mancozeb. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: புரோபிகோனசோல் அல்லது மான்கோசெப். வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "banana__yb_sigatoka": {
+  "type": "disease",
+  "name_en": "Sigatoka leaf spot (YB type)",
+  "name_ta": "சிகடோகா இலைப்புள்ளி நோய் (YB வகை)",
+  "care_en": [
+   "Remove and destroy badly infected leaves; do not leave them in the field.",
+   "Improve drainage and plant spacing; control weeds.",
+   "Do not leave cut leaves lying in the field."
+  ],
+  "care_ta": [
+   "கடுமையாகப் பாதிக்கப்பட்ட இலைகளை அகற்றி அழிக்கவும்; வயலில் விட்டுவிடாதீர்கள்.",
+   "வடிகாலையும் செடி இடைவெளியையும் மேம்படுத்தவும்; களைகளைக் கட்டுப்படுத்தவும்.",
+   "வெட்டிய இலைகளை வயலில் போட்டு வைக்காதீர்கள்."
+  ],
+  "chem_en": "Commonly advised: propiconazole or mancozeb. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: புரோபிகோனசோல் அல்லது மான்கோசெப். வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "cauliflower__bacterial_spot_rot": {
+  "type": "disease",
+  "name_en": "Bacterial spot and rot",
+  "name_ta": "பாக்டீரியா புள்ளி மற்றும் அழுகல் நோய்",
+  "care_en": [
+   "Use healthy, disease-free seed or planting material.",
+   "Avoid overhead irrigation and water-logging.",
+   "Rotate crops and clear crop residue after harvest."
+  ],
+  "care_ta": [
+   "நோயற்ற, தரமான விதை அல்லது நடவுப் பொருளைப் பயன்படுத்தவும்.",
+   "மேலிருந்து நீர் பாய்ச்சுவதையும் நீர் தேங்குவதையும் தவிர்க்கவும்.",
+   "பயிர் சுழற்சி செய்து, அறுவடைக்குப் பின் பயிர் எச்சங்களை அகற்றவும்."
+  ],
+  "chem_en": "Commonly advised: copper oxychloride. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: காப்பர் ஆக்ஸிகுளோரைடு. வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "cauliflower__blackrot": {
+  "type": "disease",
+  "name_en": "Black rot",
+  "name_ta": "கருப்பு அழுகல் நோய்",
+  "care_en": [
+   "Use disease-free seed; seed treatment may be advised by your agriculture officer.",
+   "Remove infected plants and avoid planting cabbage-family crops in the same field again and again.",
+   "Avoid overhead irrigation and water-logging."
+  ],
+  "care_ta": [
+   "நோயற்ற விதையைப் பயன்படுத்தவும்; விதை நேர்த்தி செய்ய வேளாண் அலுவலர் பரிந்துரைக்கலாம்.",
+   "பாதிக்கப்பட்ட செடிகளை அகற்றவும்; முட்டைகோஸ் வகைப் பயிர்களை ஒரே வயலில் தொடர்ந்து பயிரிடாதீர்கள்.",
+   "மேலிருந்து நீர் பாய்ச்சுவதையும் நீர் தேங்குவதையும் தவிர்க்கவும்."
+  ],
+  "chem_en": "Commonly advised: copper oxychloride. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: காப்பர் ஆக்ஸிகுளோரைடு. வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "cauliflower__downy_mildew": {
+  "type": "disease",
+  "name_en": "Downy mildew",
+  "name_ta": "அடிச்சாம்பல் நோய்",
+  "care_en": [
+   "Keep proper spacing between plants for good air flow.",
+   "Avoid overhead irrigation and water-logging.",
+   "Remove and destroy badly infected leaves; do not leave them in the field."
+  ],
+  "care_ta": [
+   "காற்றோட்டத்திற்காக செடிகளுக்கு இடையே தகுந்த இடைவெளி விடவும்.",
+   "மேலிருந்து நீர் பாய்ச்சுவதையும் நீர் தேங்குவதையும் தவிர்க்கவும்.",
+   "கடுமையாகப் பாதிக்கப்பட்ட இலைகளை அகற்றி அழிக்கவும்; வயலில் விட்டுவிடாதீர்கள்."
+  ],
+  "chem_en": "Commonly advised: mancozeb or metalaxyl. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: மான்கோசெப் அல்லது மெட்டலாக்சில். வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "cauliflower__healthy": {
+  "type": "healthy",
+  "name_en": "Healthy leaf",
+  "name_ta": "ஆரோக்கியமான இலை",
+  "care_en": [
+   "No disease seen. Keep up regular care: balanced fertiliser, good drainage and weeding.",
+   "Check your leaves regularly so problems are caught early."
+  ],
+  "care_ta": [
+   "நோய் எதுவும் தெரியவில்லை. சமச்சீர் உரம், நல்ல வடிகால், களை எடுத்தல் போன்ற வழக்கமான பராமரிப்பைத் தொடரவும்.",
+   "பிரச்சனைகளை ஆரம்பத்திலேயே கண்டறிய இலைகளை அடிக்கடி பரிசோதிக்கவும்."
+  ],
+  "chem_en": "",
+  "chem_ta": ""
+ },
+ "chilli__anthracnose": {
+  "type": "disease",
+  "name_en": "Anthracnose",
+  "name_ta": "ஆந்த்ராக்னோஸ் நோய்",
+  "care_en": [
+   "Pick and destroy infected fruits and clear plant debris.",
+   "Use healthy, disease-free seed or planting material.",
+   "Avoid overhead irrigation and water-logging."
+  ],
+  "care_ta": [
+   "பாதிக்கப்பட்ட காய்களைப் பறித்து அழிக்கவும்; செடிக் குப்பைகளை அகற்றவும்.",
+   "நோயற்ற, தரமான விதை அல்லது நடவுப் பொருளைப் பயன்படுத்தவும்.",
+   "மேலிருந்து நீர் பாய்ச்சுவதையும் நீர் தேங்குவதையும் தவிர்க்கவும்."
+  ],
+  "chem_en": "Commonly advised: mancozeb or carbendazim. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: மான்கோசெப் அல்லது கார்பெண்டசிம். வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "chilli__healthy": {
+  "type": "healthy",
+  "name_en": "Healthy leaf",
+  "name_ta": "ஆரோக்கியமான இலை",
+  "care_en": [
+   "No disease seen. Keep up regular care: balanced fertiliser, good drainage and weeding.",
+   "Check your leaves regularly so problems are caught early."
+  ],
+  "care_ta": [
+   "நோய் எதுவும் தெரியவில்லை. சமச்சீர் உரம், நல்ல வடிகால், களை எடுத்தல் போன்ற வழக்கமான பராமரிப்பைத் தொடரவும்.",
+   "பிரச்சனைகளை ஆரம்பத்திலேயே கண்டறிய இலைகளை அடிக்கடி பரிசோதிக்கவும்."
+  ],
+  "chem_en": "",
+  "chem_ta": ""
+ },
+ "chilli__leafcurl": {
+  "type": "virus",
+  "name_en": "Leaf curl",
+  "name_ta": "இலை சுருள் நோய்",
+  "care_en": [
+   "Virus diseases cannot be cured; remove and destroy infected plants early.",
+   "Control whiteflies and thrips that carry the disease: yellow sticky traps, neem sprays, and net-covered nurseries.",
+   "Plant healthy seedlings raised under net."
+  ],
+  "care_ta": [
+   "வைரஸ் நோய்களுக்கு மருந்து இல்லை; பாதிக்கப்பட்ட செடிகளை உடனே அகற்றி அழிக்கவும்.",
+   "நோயைப் பரப்பும் வெள்ளை ஈ, இலைப்பேன்களைக் கட்டுப்படுத்தவும்: மஞ்சள் ஒட்டுப் பொறிகள், வேம்பு தெளிப்பு, வலை போட்ட நாற்றங்கால்.",
+   "வலைக்குள் வளர்க்கப்பட்ட ஆரோக்கியமான நாற்றுகளை நடவும்."
+  ],
+  "chem_en": "Your agriculture officer may advise an insecticide for the insect carriers; there is no chemical cure for the virus.",
+  "chem_ta": "நோயைப் பரப்பும் பூச்சிகளுக்கு வேளாண் அலுவலர் பூச்சிக்கொல்லி பரிந்துரைக்கலாம்; வைரஸுக்கு இரசாயன மருந்து இல்லை."
+ },
+ "chilli__leafspot": {
+  "type": "disease",
+  "name_en": "Leaf spot",
+  "name_ta": "இலைப்புள்ளி நோய்",
+  "care_en": [
+   "Remove and destroy badly infected leaves; do not leave them in the field.",
+   "Avoid overhead irrigation and water-logging.",
+   "Rotate crops and clear crop residue after harvest."
+  ],
+  "care_ta": [
+   "கடுமையாகப் பாதிக்கப்பட்ட இலைகளை அகற்றி அழிக்கவும்; வயலில் விட்டுவிடாதீர்கள்.",
+   "மேலிருந்து நீர் பாய்ச்சுவதையும் நீர் தேங்குவதையும் தவிர்க்கவும்.",
+   "பயிர் சுழற்சி செய்து, அறுவடைக்குப் பின் பயிர் எச்சங்களை அகற்றவும்."
+  ],
+  "chem_en": "Commonly advised: mancozeb or copper oxychloride. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: மான்கோசெப் அல்லது காப்பர் ஆக்ஸிகுளோரைடு. வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "chilli__whitefly": {
+  "type": "pest",
+  "name_en": "Whitefly damage",
+  "name_ta": "வெள்ளை ஈ தாக்குதல்",
+  "care_en": [
+   "Use yellow sticky traps to catch adult whiteflies.",
+   "Spray neem-based products, especially under the leaves.",
+   "Remove weeds and badly infested leaves; whiteflies also spread leaf curl virus."
+  ],
+  "care_ta": [
+   "வளர்ந்த வெள்ளை ஈக்களைப் பிடிக்க மஞ்சள் ஒட்டுப் பொறிகளைப் பயன்படுத்தவும்.",
+   "வேம்பு சார்ந்த மருந்துகளை, குறிப்பாக இலையின் அடிப்பகுதியில் தெளிக்கவும்.",
+   "களைகளையும் அதிகம் பாதிக்கப்பட்ட இலைகளையும் அகற்றவும்; வெள்ளை ஈ இலை சுருள் வைரஸையும் பரப்பும்."
+  ],
+  "chem_en": "If damage is heavy, ask your agriculture officer which insecticide to use and how much.",
+  "chem_ta": "பாதிப்பு அதிகமாக இருந்தால், எந்த பூச்சிக்கொல்லியை எவ்வளவு பயன்படுத்துவது என வேளாண் அலுவலரிடம் கேட்கவும்."
+ },
+ "chilli__yellowish": {
+  "type": "nutrient",
+  "name_en": "Yellowing leaves",
+  "name_ta": "இலை மஞ்சளாதல்",
+  "care_en": [
+   "Yellowing can be caused by a nutrient shortage, water-logging, root problems or virus.",
+   "Check drainage, and do a soil test before adding extra fertiliser.",
+   "Look under the leaves for whiteflies or thrips."
+  ],
+  "care_ta": [
+   "ஊட்டச்சத்து குறைபாடு, நீர் தேக்கம், வேர் பிரச்சனை அல்லது வைரஸ் காரணமாக இலைகள் மஞ்சளாகலாம்.",
+   "வடிகாலைச் சரிபார்க்கவும்; கூடுதல் உரமிடும் முன் மண் பரிசோதனை செய்யவும்.",
+   "இலையின் அடியில் வெள்ளை ஈ அல்லது இலைப்பேன் உள்ளதா எனப் பார்க்கவும்."
+  ],
+  "chem_en": "",
+  "chem_ta": ""
+ },
+ "groundnut__early_leaf_spot": {
+  "type": "disease",
+  "name_en": "Early leaf spot",
+  "name_ta": "ஆரம்பகால இலைப்புள்ளி நோய்",
+  "care_en": [
+   "Rotate crops and clear crop residue after harvest.",
+   "Remove infected leaves and old crop residue; treat seed as advised.",
+   "Choose resistant or tolerant varieties where available."
+  ],
+  "care_ta": [
+   "பயிர் சுழற்சி செய்து, அறுவடைக்குப் பின் பயிர் எச்சங்களை அகற்றவும்.",
+   "பாதிக்கப்பட்ட இலைகளையும் பழைய பயிர் எச்சங்களையும் அகற்றவும்; பரிந்துரைப்படி விதை நேர்த்தி செய்யவும்.",
+   "கிடைக்குமிடத்து நோய் எதிர்ப்புத் திறன் கொண்ட இரகங்களைத் தேர்ந்தெடுக்கவும்."
+  ],
+  "chem_en": "Commonly advised: chlorothalonil or mancozeb. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: குளோரோதலோனில் அல்லது மான்கோசெப். வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "groundnut__early_rust": {
+  "type": "disease",
+  "name_en": "Early rust",
+  "name_ta": "ஆரம்பகால துரு நோய்",
+  "care_en": [
+   "Remove volunteer groundnut plants and clear crop residue after harvest.",
+   "Avoid very dense sowing so air can move between plants.",
+   "Choose resistant or tolerant varieties where available."
+  ],
+  "care_ta": [
+   "தானாக முளைத்த நிலக்கடலைச் செடிகளையும் அறுவடைக்குப் பின் பயிர் எச்சங்களையும் அகற்றவும்.",
+   "செடிகளுக்கிடையே காற்று செல்ல மிக நெருக்கமான விதைப்பைத் தவிர்க்கவும்.",
+   "கிடைக்குமிடத்து நோய் எதிர்ப்புத் திறன் கொண்ட இரகங்களைத் தேர்ந்தெடுக்கவும்."
+  ],
+  "chem_en": "Commonly advised: chlorothalonil or mancozeb. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: குளோரோதலோனில் அல்லது மான்கோசெப். வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "groundnut__healthy": {
+  "type": "healthy",
+  "name_en": "Healthy leaf",
+  "name_ta": "ஆரோக்கியமான இலை",
+  "care_en": [
+   "No disease seen. Keep up regular care: balanced fertiliser, good drainage and weeding.",
+   "Check your leaves regularly so problems are caught early."
+  ],
+  "care_ta": [
+   "நோய் எதுவும் தெரியவில்லை. சமச்சீர் உரம், நல்ல வடிகால், களை எடுத்தல் போன்ற வழக்கமான பராமரிப்பைத் தொடரவும்.",
+   "பிரச்சனைகளை ஆரம்பத்திலேயே கண்டறிய இலைகளை அடிக்கடி பரிசோதிக்கவும்."
+  ],
+  "chem_en": "",
+  "chem_ta": ""
+ },
+ "groundnut__late_leaf_spot": {
+  "type": "disease",
+  "name_en": "Late leaf spot",
+  "name_ta": "பின்பருவ இலைப்புள்ளி நோய்",
+  "care_en": [
+   "Rotate crops and clear crop residue after harvest.",
+   "Remove infected leaves and old crop residue; treat seed as advised.",
+   "Choose resistant or tolerant varieties where available."
+  ],
+  "care_ta": [
+   "பயிர் சுழற்சி செய்து, அறுவடைக்குப் பின் பயிர் எச்சங்களை அகற்றவும்.",
+   "பாதிக்கப்பட்ட இலைகளையும் பழைய பயிர் எச்சங்களையும் அகற்றவும்; பரிந்துரைப்படி விதை நேர்த்தி செய்யவும்.",
+   "கிடைக்குமிடத்து நோய் எதிர்ப்புத் திறன் கொண்ட இரகங்களைத் தேர்ந்தெடுக்கவும்."
+  ],
+  "chem_en": "Commonly advised: chlorothalonil or mancozeb. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: குளோரோதலோனில் அல்லது மான்கோசெப். வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "groundnut__nutrition_deficiency": {
+  "type": "nutrient",
+  "name_en": "Nutrient deficiency",
+  "name_ta": "ஊட்டச்சத்து குறைபாடு",
+  "care_en": [
+   "Do a soil test to find out which nutrient is short.",
+   "Gypsum at flowering and correcting iron or zinc shortage are commonly advised for groundnut; confirm with your soil test.",
+   "Avoid water-logging, which also makes leaves yellow."
+  ],
+  "care_ta": [
+   "எந்த ஊட்டச்சத்து குறைவாக உள்ளது என அறிய மண் பரிசோதனை செய்யவும்.",
+   "நிலக்கடலைக்கு பூக்கும் தருணத்தில் ஜிப்சம் இடுவதும், இரும்பு அல்லது துத்தநாகக் குறைபாட்டைச் சரிசெய்வதும் பொதுவாகப் பரிந்துரைக்கப்படும்; மண் பரிசோதனை முடிவின்படி உறுதிசெய்யவும்.",
+   "நீர் தேங்குவதைத் தவிர்க்கவும்; அதுவும் இலைகளை மஞ்சளாக்கும்."
+  ],
+  "chem_en": "",
+  "chem_ta": ""
+ },
+ "groundnut__rust": {
+  "type": "disease",
+  "name_en": "Rust",
+  "name_ta": "துரு நோய்",
+  "care_en": [
+   "Remove volunteer groundnut plants and clear crop residue after harvest.",
+   "Avoid very dense sowing so air can move between plants.",
+   "Choose resistant or tolerant varieties where available."
+  ],
+  "care_ta": [
+   "தானாக முளைத்த நிலக்கடலைச் செடிகளையும் அறுவடைக்குப் பின் பயிர் எச்சங்களையும் அகற்றவும்.",
+   "செடிகளுக்கிடையே காற்று செல்ல மிக நெருக்கமான விதைப்பைத் தவிர்க்கவும்.",
+   "கிடைக்குமிடத்து நோய் எதிர்ப்புத் திறன் கொண்ட இரகங்களைத் தேர்ந்தெடுக்கவும்."
+  ],
+  "chem_en": "Commonly advised: chlorothalonil or mancozeb. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: குளோரோதலோனில் அல்லது மான்கோசெப். வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "paddy__bacterial_leaf_blight": {
+  "type": "disease",
+  "name_en": "Bacterial leaf blight",
+  "name_ta": "பாக்டீரியா இலைக்கருகல் நோய்",
+  "care_en": [
+   "Avoid too much nitrogen fertiliser; use balanced fertiliser.",
+   "Drain the field and do not let water flow in from infected fields.",
+   "Use resistant varieties and healthy seed."
+  ],
+  "care_ta": [
+   "அதிக தழைச்சத்து (நைட்ரஜன்) உரத்தைத் தவிர்த்து, சமச்சீர் உரமிடவும்.",
+   "வயலில் நீரை வடிக்கவும்; பாதிக்கப்பட்ட வயல்களிலிருந்து நீர் வருவதைத் தடுக்கவும்.",
+   "நோய் எதிர்ப்பு இரகங்களையும் ஆரோக்கியமான விதையையும் பயன்படுத்தவும்."
+  ],
+  "chem_en": "Commonly advised: copper oxychloride. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: காப்பர் ஆக்ஸிகுளோரைடு. வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "paddy__bacterial_leaf_streak": {
+  "type": "disease",
+  "name_en": "Bacterial leaf streak",
+  "name_ta": "பாக்டீரியா இலைக் கோடு நோய்",
+  "care_en": [
+   "Avoid too much nitrogen fertiliser; use balanced fertiliser.",
+   "Use healthy, disease-free seed or planting material.",
+   "Avoid damaging leaves while working in the field."
+  ],
+  "care_ta": [
+   "அதிக தழைச்சத்து (நைட்ரஜன்) உரத்தைத் தவிர்த்து, சமச்சீர் உரமிடவும்.",
+   "நோயற்ற, தரமான விதை அல்லது நடவுப் பொருளைப் பயன்படுத்தவும்.",
+   "வயலில் வேலை செய்யும்போது இலைகள் சேதமடைவதைத் தவிர்க்கவும்."
+  ],
+  "chem_en": "Commonly advised: copper oxychloride. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: காப்பர் ஆக்ஸிகுளோரைடு. வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "paddy__blast": {
+  "type": "disease",
+  "name_en": "Blast",
+  "name_ta": "குலை நோய்",
+  "care_en": [
+   "Avoid too much nitrogen fertiliser; use balanced fertiliser.",
+   "Choose resistant or tolerant varieties where available.",
+   "Avoid very dense planting and remove infected weeds and stubble."
+  ],
+  "care_ta": [
+   "அதிக தழைச்சத்து (நைட்ரஜன்) உரத்தைத் தவிர்த்து, சமச்சீர் உரமிடவும்.",
+   "கிடைக்குமிடத்து நோய் எதிர்ப்புத் திறன் கொண்ட இரகங்களைத் தேர்ந்தெடுக்கவும்.",
+   "மிக நெருக்கமான நடவைத் தவிர்க்கவும்; நோய் தாக்கிய களைகளையும் தாள்களையும் அகற்றவும்."
+  ],
+  "chem_en": "Commonly advised: tricyclazole or isoprothiolane. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: ட்ரைசைக்ளசோல் அல்லது ஐசோப்ரோதியோலேன். வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "paddy__brown_spot": {
+  "type": "disease",
+  "name_en": "Brown spot",
+  "name_ta": "பழுப்புப் புள்ளி நோய்",
+  "care_en": [
+   "Poor nutrition makes this disease worse. Apply balanced fertiliser including potash.",
+   "Use healthy, disease-free seed or planting material.",
+   "Keep the field and its borders free of weeds."
+  ],
+  "care_ta": [
+   "ஊட்டச்சத்து குறைவு இந்நோயை அதிகரிக்கும். பொட்டாஷ் உள்பட சமச்சீர் உரமிடவும்.",
+   "நோயற்ற, தரமான விதை அல்லது நடவுப் பொருளைப் பயன்படுத்தவும்.",
+   "வயலையும் வரப்புகளையும் களையின்றி வைத்திருக்கவும்."
+  ],
+  "chem_en": "Commonly advised: mancozeb or propiconazole. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: மான்கோசெப் அல்லது புரோபிகோனசோல். வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "paddy__downy_mildew": {
+  "type": "disease",
+  "name_en": "Downy mildew",
+  "name_ta": "அடிச்சாம்பல் நோய்",
+  "care_en": [
+   "Avoid water-logging and improve drainage.",
+   "Remove and destroy infected plants.",
+   "Use healthy, disease-free seed or planting material."
+  ],
+  "care_ta": [
+   "நீர் தேங்குவதைத் தவிர்த்து வடிகாலை மேம்படுத்தவும்.",
+   "பாதிக்கப்பட்ட செடிகளை அகற்றி அழிக்கவும்.",
+   "நோயற்ற, தரமான விதை அல்லது நடவுப் பொருளைப் பயன்படுத்தவும்."
+  ],
+  "chem_en": "Ask your agriculture officer whether a fungicide is needed for your field.",
+  "chem_ta": "உங்கள் வயலுக்கு பூஞ்சைக்கொல்லி தேவையா என வேளாண் அலுவலரிடம் கேட்கவும்."
+ },
+ "paddy__healthy": {
+  "type": "healthy",
+  "name_en": "Healthy leaf",
+  "name_ta": "ஆரோக்கியமான இலை",
+  "care_en": [
+   "No disease seen. Keep up regular care: balanced fertiliser, good drainage and weeding.",
+   "Check your leaves regularly so problems are caught early."
+  ],
+  "care_ta": [
+   "நோய் எதுவும் தெரியவில்லை. சமச்சீர் உரம், நல்ல வடிகால், களை எடுத்தல் போன்ற வழக்கமான பராமரிப்பைத் தொடரவும்.",
+   "பிரச்சனைகளை ஆரம்பத்திலேயே கண்டறிய இலைகளை அடிக்கடி பரிசோதிக்கவும்."
+  ],
+  "chem_en": "",
+  "chem_ta": ""
+ },
+ "paddy__hispa": {
+  "type": "pest",
+  "name_en": "Rice hispa (insect damage)",
+  "name_ta": "ஹிஸ்பா வண்டு தாக்குதல்",
+  "care_en": [
+   "Remove weeds and grasses around the field where the beetle lives.",
+   "Clip the leaf tips of seedlings before transplanting and remove badly damaged leaves.",
+   "Avoid too much nitrogen fertiliser; use balanced fertiliser."
+  ],
+  "care_ta": [
+   "வண்டு தங்கும் வயலைச் சுற்றியுள்ள களைகளையும் புற்களையும் அகற்றவும்.",
+   "நடவுக்கு முன் நாற்றுகளின் இலை நுனிகளைக் கிள்ளி விடவும்; கடுமையாக சேதமடைந்த இலைகளை அகற்றவும்.",
+   "அதிக தழைச்சத்து (நைட்ரஜன்) உரத்தைத் தவிர்த்து, சமச்சீர் உரமிடவும்."
+  ],
+  "chem_en": "If damage is heavy, ask your agriculture officer which insecticide to use and how much.",
+  "chem_ta": "பாதிப்பு அதிகமாக இருந்தால், எந்த பூச்சிக்கொல்லியை எவ்வளவு பயன்படுத்துவது என வேளாண் அலுவலரிடம் கேட்கவும்."
+ },
+ "paddy__tungro": {
+  "type": "virus",
+  "name_en": "Tungro",
+  "name_ta": "துங்ரோ நோய்",
+  "care_en": [
+   "Tungro is spread by green leafhoppers. Control them early with light traps and by removing weeds.",
+   "Remove and destroy infected plants and stubble.",
+   "Use resistant varieties, and plant at the same time as your neighbours."
+  ],
+  "care_ta": [
+   "துங்ரோ நோயை பச்சை தத்துப்பூச்சிகள் பரப்புகின்றன. விளக்குப் பொறிகள் வைத்தும் களைகளை அகற்றியும் அவற்றை ஆரம்பத்திலேயே கட்டுப்படுத்தவும்.",
+   "பாதிக்கப்பட்ட செடிகளையும் தாள்களையும் அகற்றி அழிக்கவும்.",
+   "நோய் எதிர்ப்பு இரகங்களைப் பயன்படுத்தவும்; அக்கம்பக்க வயல்களுடன் ஒரே நேரத்தில் நடவு செய்யவும்."
+  ],
+  "chem_en": "An insecticide against leafhoppers may be advised; consult your agriculture officer. The virus itself cannot be cured.",
+  "chem_ta": "தத்துப்பூச்சிகளுக்கு பூச்சிக்கொல்லி பரிந்துரைக்கப்படலாம்; வேளாண் அலுவலரை அணுகவும். வைரஸை குணப்படுத்த முடியாது."
+ },
+ "radish__black_leaf_spot": {
+  "type": "disease",
+  "name_en": "Black leaf spot",
+  "name_ta": "கருப்பு இலைப்புள்ளி நோய்",
+  "care_en": [
+   "Remove and destroy badly infected leaves; do not leave them in the field.",
+   "Rotate crops and clear crop residue after harvest.",
+   "Use healthy, disease-free seed or planting material."
+  ],
+  "care_ta": [
+   "கடுமையாகப் பாதிக்கப்பட்ட இலைகளை அகற்றி அழிக்கவும்; வயலில் விட்டுவிடாதீர்கள்.",
+   "பயிர் சுழற்சி செய்து, அறுவடைக்குப் பின் பயிர் எச்சங்களை அகற்றவும்.",
+   "நோயற்ற, தரமான விதை அல்லது நடவுப் பொருளைப் பயன்படுத்தவும்."
+  ],
+  "chem_en": "Commonly advised: mancozeb or copper oxychloride. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: மான்கோசெப் அல்லது காப்பர் ஆக்ஸிகுளோரைடு. வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "radish__downey_mildew": {
+  "type": "disease",
+  "name_en": "Downy mildew",
+  "name_ta": "அடிச்சாம்பல் நோய்",
+  "care_en": [
+   "Keep proper spacing between plants for good air flow.",
+   "Avoid overhead irrigation and water-logging.",
+   "Remove and destroy badly infected leaves; do not leave them in the field."
+  ],
+  "care_ta": [
+   "காற்றோட்டத்திற்காக செடிகளுக்கு இடையே தகுந்த இடைவெளி விடவும்.",
+   "மேலிருந்து நீர் பாய்ச்சுவதையும் நீர் தேங்குவதையும் தவிர்க்கவும்.",
+   "கடுமையாகப் பாதிக்கப்பட்ட இலைகளை அகற்றி அழிக்கவும்; வயலில் விட்டுவிடாதீர்கள்."
+  ],
+  "chem_en": "Commonly advised: mancozeb or metalaxyl. Use only as advised by your agriculture officer, and follow the label dose.",
+  "chem_ta": "பொதுவாகப் பரிந்துரைக்கப்படுவது: மான்கோசெப் அல்லது மெட்டலாக்சில். வேளாண் அலுவலரின் ஆலோசனைப்படி, லேபிளில் உள்ள அளவைப் பின்பற்றி மட்டும் பயன்படுத்தவும்."
+ },
+ "radish__flea_beetle": {
+  "type": "pest",
+  "name_en": "Flea beetle damage",
+  "name_ta": "பிளீ வண்டு தாக்குதல்",
+  "care_en": [
+   "Cover young seedlings with fine net to keep beetles away.",
+   "Keep the field and its borders free of weeds.",
+   "Neem-based sprays can help reduce pests."
+  ],
+  "care_ta": [
+   "வண்டுகள் வராமல் இருக்க இளம் நாற்றுகளை மெல்லிய வலையால் மூடவும்.",
+   "வயலையும் வரப்புகளையும் களையின்றி வைத்திருக்கவும்.",
+   "வேம்பு சார்ந்த தெளிப்புகள் பூச்சிகளைக் குறைக்க உதவும்."
+  ],
+  "chem_en": "If damage is heavy, ask your agriculture officer which insecticide to use and how much.",
+  "chem_ta": "பாதிப்பு அதிகமாக இருந்தால், எந்த பூச்சிக்கொல்லியை எவ்வளவு பயன்படுத்துவது என வேளாண் அலுவலரிடம் கேட்கவும்."
+ },
+ "radish__healthy": {
+  "type": "healthy",
+  "name_en": "Healthy leaf",
+  "name_ta": "ஆரோக்கியமான இலை",
+  "care_en": [
+   "No disease seen. Keep up regular care: balanced fertiliser, good drainage and weeding.",
+   "Check your leaves regularly so problems are caught early."
+  ],
+  "care_ta": [
+   "நோய் எதுவும் தெரியவில்லை. சமச்சீர் உரம், நல்ல வடிகால், களை எடுத்தல் போன்ற வழக்கமான பராமரிப்பைத் தொடரவும்.",
+   "பிரச்சனைகளை ஆரம்பத்திலேயே கண்டறிய இலைகளை அடிக்கடி பரிசோதிக்கவும்."
+  ],
+  "chem_en": "",
+  "chem_ta": ""
+ },
+ "radish__mosaic": {
+  "type": "virus",
+  "name_en": "Mosaic virus",
+  "name_ta": "மொசைக் வைரஸ் நோய்",
+  "care_en": [
+   "Virus diseases cannot be cured; remove and destroy infected plants early.",
+   "Control aphids, which spread the virus.",
+   "Use healthy, disease-free seed or planting material."
+  ],
+  "care_ta": [
+   "வைரஸ் நோய்களுக்கு மருந்து இல்லை; பாதிக்கப்பட்ட செடிகளை உடனே அகற்றி அழிக்கவும்.",
+   "வைரஸைப் பரப்பும் அசுவினிப் பூச்சிகளைக் கட்டுப்படுத்தவும்.",
+   "நோயற்ற, தரமான விதை அல்லது நடவுப் பொருளைப் பயன்படுத்தவும்."
+  ],
+  "chem_en": "",
+  "chem_ta": ""
+ }
+}
