@@ -261,7 +261,7 @@ private fun Pill(text: String, bg: Color, fg: Color) {
 private fun labelName(t: T, advice: Map<String, AdviceEntry>, label: String): String =
     advice[label]?.let { if (t.tamil) it.nameTa else it.nameEn } ?: prettyLabel(label)
 
-// Big rounded button with a small circled "+", like the reference design
+// Big rounded button, like the reference design
 @Composable
 private fun PillButton(
     text: String,
@@ -284,11 +284,6 @@ private fun PillButton(
         border = if (filled) null else BorderStroke(1.5.dp, if (enabled) Green else off),
         modifier = modifier.fillMaxWidth().heightIn(min = 56.dp),
     ) {
-        Box(
-            modifier = Modifier.size(24.dp).border(1.5.dp, LocalContentColor.current, CircleShape),
-            contentAlignment = Alignment.Center,
-        ) { Text("+", fontSize = 16.sp, fontWeight = FontWeight.Bold) }
-        Spacer(Modifier.size(10.dp))
         Text(text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
     }
 }
@@ -342,10 +337,6 @@ private fun HomeScreen(
     onHistory: () -> Unit,
     onToggleLang: () -> Unit,
 ) {
-    val context = LocalContext.current
-    val advice = remember { runCatching { AdviceRepo.load(context) }.getOrNull() ?: emptyMap() }
-    val recent = remember { HistoryStore.load(context).take(3) }
-    val dateFormat = remember { java.text.SimpleDateFormat("dd MMM yyyy, hh:mm a", java.util.Locale.getDefault()) }
     val today = remember(t.tamil) {
         java.text.SimpleDateFormat(
             "EEEE, dd MMM yyyy",
@@ -476,22 +467,6 @@ private fun HomeScreen(
                 )
             }
 
-            if (recent.isNotEmpty()) {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    Text(
-                        t.s("Recent scans", "சமீபத்திய சோதனைகள்"),
-                        fontSize = 18.sp,
-                        fontWeight = FontWeight.Bold,
-                        color = GreenDark,
-                    )
-                    TextButton(onClick = onHistory) { Text(t.s("View all", "அனைத்தும்"), color = Green) }
-                }
-                recent.forEach { HistoryRow(t, it, advice, dateFormat) }
-            }
             Spacer(Modifier.height(8.dp))
         }
     }
@@ -522,7 +497,6 @@ private fun ResultScreen(
     var savedFor by rememberSaveable { mutableStateOf<String?>(null) }
     // History id of the current result (feedback is attached to it); null = nothing saved for this photo
     var savedId by rememberSaveable { mutableStateOf<Long?>(null) }
-    var showDetails by remember { mutableStateOf(false) }
 
     LaunchedEffect(bitmap, cropId) {
         val bmp = bitmap ?: return@LaunchedEffect
@@ -546,7 +520,7 @@ private fun ResultScreen(
         if (res != null && cropId != null && !wrongCrop && savedFor != key) {
             savedFor = key
             val top = res.top.first()
-            val noLeaf = q?.noLeaf == true
+            val noLeaf = q?.noLeaf == true || res.looksLikeNonLeaf
             val sure = top.confidence >= CONFIDENCE_THRESHOLD &&
                     res.cropMass >= MIN_CROP_MASS && !noLeaf
             // a photo with no leaf is saved as "none__no_leaf" so History does not show a made-up disease
@@ -624,6 +598,31 @@ private fun ResultScreen(
             quality?.noLeaf == true -> {
                 // no leaf in the photo: the tips card above is enough, so no prediction is shown
             }
+            result != null && result.looksLikeNonLeaf -> {
+                // the model itself says this is not a leaf of a supported crop
+                SoftCard(color = RedSoft, border = null) {
+                    Text(
+                        t.s(
+                            "This does not look like a leaf of a supported crop",
+                            "இது ஆதரிக்கப்படும் பயிரின் இலை போலத் தெரியவில்லை"
+                        ),
+                        fontSize = 20.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = Red,
+                    )
+                    Text(
+                        t.s(
+                            "Take a close, sharp photo of one leaf in daylight, filling the frame.",
+                            "நல்ல வெளிச்சத்தில் ஒரு இலையை நெருக்கமாக, தெளிவாகப் புகைப்படம் எடுக்கவும்."
+                        )
+                    )
+                }
+                val nonLeafId = savedId
+                if (nonLeafId != null && cropId != null) {
+                    // if the photo really is a leaf, the user can tell us (this helps improve the model)
+                    FeedbackSection(t, advice, cropId, Prediction("none__not_a_leaf", result.noneMass), false, nonLeafId)
+                }
+            }
             result != null -> {
                 PredictionCard(t, result, advice, cropId, severity, onChangeCrop)
                 val id = savedId
@@ -641,7 +640,7 @@ private fun ResultScreen(
             }
         }
 
-        if (result != null && quality?.noLeaf != true) {
+        if (result != null && quality?.noLeaf != true && !result.looksLikeNonLeaf) {
             Text(
                 t.s(
                     "This is an AI suggestion, not a confirmed diagnosis. For serious crop problems, consult your local agriculture officer.",
@@ -652,39 +651,6 @@ private fun ResultScreen(
             )
         }
 
-        // Testing aids, hidden until opened (remove before the final release)
-        if (quality != null || result != null) {
-            TextButton(onClick = { showDetails = !showDetails }) {
-                Text(
-                    (if (showDetails) "▾ " else "▸ ") + t.s("Technical details", "தொழில்நுட்ப விவரங்கள்"),
-                    fontSize = 13.sp,
-                )
-            }
-            if (showDetails) {
-                quality?.let { q ->
-                    Text(
-                        "Photo check: sharpness ${q.sharpness.roundToInt()}, brightness ${q.brightness.roundToInt()}, " +
-                                "leaf ${(q.leafFraction * 100).roundToInt()}%, green ${(q.greenFraction * 100).roundToInt()}%",
-                        fontSize = 11.sp,
-                    )
-                }
-                if (severity != null) Text("Severity raw: ${(severity!! * 100).roundToInt()}%", fontSize = 11.sp)
-                if (result != null) {
-                    Text(
-                        "Crop match: ${(result.cropMass * 100).roundToInt()}%   |   Model's view: " +
-                                result.cropMasses.entries.sortedByDescending { it.value }.take(3)
-                                    .joinToString(", ") { "${it.key} ${(it.value * 100).roundToInt()}%" },
-                        fontSize = 11.sp,
-                    )
-                    if (result.suggestedCrop(cropId) == null) {
-                        Text(t.s("Other possibilities", "பிற சாத்தியங்கள்"), fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
-                        result.top.drop(1).forEach {
-                            Text("• ${labelName(t, advice, it.label)} — ${(it.confidence * 100).roundToInt()}%", fontSize = 12.sp)
-                        }
-                    }
-                }
-            }
-        }
         Spacer(Modifier.height(16.dp))
     }
 }
@@ -963,8 +929,16 @@ private fun PredictionCard(
                     )
                 )
             }
-            Text(t.s("Closest guesses", "நெருங்கிய கணிப்புகள்"), fontWeight = FontWeight.SemiBold)
-            r.top.forEach { Text("• ${labelName(t, advice, it.label)}") }
+            Text(
+                t.s("Closest guesses (most likely first)", "நெருங்கிய கணிப்புகள் (அதிக வாய்ப்பு முதலில்)"),
+                fontWeight = FontWeight.SemiBold,
+            )
+            r.top.forEachIndexed { i, p ->
+                Text(
+                    "• ${labelName(t, advice, p.label)}",
+                    fontWeight = if (i == 0) FontWeight.Bold else FontWeight.Normal,
+                )
+            }
         }
     }
 }
